@@ -9,7 +9,7 @@ export default function Home() {
     <main className={styles.page}>
       <div className={styles.content}>
         <Heading level="1" className={styles.wordmark}>
-          atelier rhizome
+          rhizome
         </Heading>
 
         <div className={styles.blurb}>

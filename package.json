@@ -1,7 +1,7 @@
 {
-  "name": "atelier-rhizome",
+  "name": "rhizome",
   "private": true,
-  "description": "Atelier Rhizome — democratizing AI",
+  "description": "rhizome: rhizomato.us",
   "license": "MIT",
   "scripts": {
     "dev": "bun --bun next dev",

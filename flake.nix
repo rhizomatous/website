@@ -1,5 +1,5 @@
 {
-  description = "atelier rhizome — rhizomato.us";
+  description = "rhizome: rhizomato.us";
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
