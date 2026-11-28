@@ -3,16 +3,16 @@
     /* ===== colors ===== */
 
     /* base colors */
-    --basalt-color-base-100: #fafafb;
-    --basalt-color-base-200: #f5f5f4;
-    --basalt-color-base-300: #c7ccd1;
-    --basalt-color-base-400: #b7bdb4;
-    --basalt-color-base-500: #73737a;
-    --basalt-color-base-600: #484a53;
-    --basalt-color-base-700: #28282b;
-    --basalt-color-base-800: #1d2126;
-    --basalt-color-base-900: #111214;
-    --basalt-color-base-1000: #08080a;
+    --basalt-color-base-100: #efffc2;
+    --basalt-color-base-200: #dbff82;
+    --basalt-color-base-300: #baff00;
+    --basalt-color-base-400: #91ca00;
+    --basalt-color-base-500: #5b8100;
+    --basalt-color-base-600: #3d5700;
+    --basalt-color-base-700: #273900;
+    --basalt-color-base-800: #182400;
+    --basalt-color-base-900: #0d1400;
+    --basalt-color-base-1000: #050900;
 
     /* ===== typography ===== */
 
@@ -127,9 +127,9 @@
 
   /* semantic colors & theming */
   @define-mixin light-theme {
-    --basalt-color-accent-default: var(--basalt-color-base-700);
-    --basalt-color-background-default: var(--basalt-color-base-200);
-    --basalt-color-background-secondary: var(--basalt-color-base-100);
+    --basalt-color-accent-default: var(--basalt-color-base-800);
+    --basalt-color-background-default: var(--basalt-color-base-300);
+    --basalt-color-background-secondary: var(--basalt-color-base-200);
     --basalt-color-border-default: var(--basalt-color-base-1000);
     --basalt-color-border-muted: var(--basalt-color-base-500);
     --basalt-color-text-default: var(--basalt-color-base-1000);
@@ -137,13 +137,13 @@
   }
 
   @define-mixin dark-theme {
-    --basalt-color-accent-default: var(--basalt-color-base-400);
-    --basalt-color-background-default: var(--basalt-color-base-900);
-    --basalt-color-background-secondary: var(--basalt-color-base-800);
-    --basalt-color-border-default: var(--basalt-color-base-300);
+    --basalt-color-accent-default: var(--basalt-color-base-800);
+    --basalt-color-background-default: var(--basalt-color-base-300);
+    --basalt-color-background-secondary: var(--basalt-color-base-200);
+    --basalt-color-border-default: var(--basalt-color-base-1000);
     --basalt-color-border-muted: var(--basalt-color-base-500);
-    --basalt-color-text-default: var(--basalt-color-base-300);
-    --basalt-color-text-muted: var(--basalt-color-base-500);
+    --basalt-color-text-default: var(--basalt-color-base-1000);
+    --basalt-color-text-muted: var(--basalt-color-base-600);
   }
 
   html {
