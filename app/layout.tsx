@@ -6,7 +6,7 @@ import type { Metadata, Viewport } from "next";
 
 export const viewport: Viewport = {
   colorScheme: "dark light",
-  themeColor: "#111214",
+  themeColor: "#baff00",
 };
 
 export const metadata: Metadata = {
