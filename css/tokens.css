@@ -3,16 +3,16 @@
     /* ===== colors ===== */
 
     /* base colors */
-    --basalt-color-base-100: #fafafb;
-    --basalt-color-base-200: #f5f5f4;
-    --basalt-color-base-300: #c7ccd1;
-    --basalt-color-base-400: #b7bdb4;
-    --basalt-color-base-500: #73737a;
-    --basalt-color-base-600: #484a53;
-    --basalt-color-base-700: #28282b;
-    --basalt-color-base-800: #1d2126;
-    --basalt-color-base-900: #111214;
-    --basalt-color-base-1000: #08080a;
+    --basalt-color-base-100: #f5f8f3;
+    --basalt-color-base-200: #e8eee4;
+    --basalt-color-base-300: #c8d5c1;
+    --basalt-color-base-400: #a9be9f;
+    --basalt-color-base-500: #7b9274;
+    --basalt-color-base-600: #53684f;
+    --basalt-color-base-700: #2d4935;
+    --basalt-color-base-800: #1d3225;
+    --basalt-color-base-900: #102219;
+    --basalt-color-base-1000: #07140d;
 
     /* ===== typography ===== */
 
@@ -131,9 +131,9 @@
     --basalt-color-background-default: var(--basalt-color-base-200);
     --basalt-color-background-secondary: var(--basalt-color-base-100);
     --basalt-color-border-default: var(--basalt-color-base-1000);
-    --basalt-color-border-muted: var(--basalt-color-base-500);
+    --basalt-color-border-muted: var(--basalt-color-base-600);
     --basalt-color-text-default: var(--basalt-color-base-1000);
-    --basalt-color-text-muted: var(--basalt-color-base-500);
+    --basalt-color-text-muted: var(--basalt-color-base-600);
   }
 
   @define-mixin dark-theme {
@@ -141,9 +141,9 @@
     --basalt-color-background-default: var(--basalt-color-base-900);
     --basalt-color-background-secondary: var(--basalt-color-base-800);
     --basalt-color-border-default: var(--basalt-color-base-300);
-    --basalt-color-border-muted: var(--basalt-color-base-500);
+    --basalt-color-border-muted: var(--basalt-color-base-400);
     --basalt-color-text-default: var(--basalt-color-base-300);
-    --basalt-color-text-muted: var(--basalt-color-base-500);
+    --basalt-color-text-muted: var(--basalt-color-base-400);
   }
 
   html {
